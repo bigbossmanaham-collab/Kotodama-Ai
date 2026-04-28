@@ -1,4 +1,3 @@
-[cultural.csv](https://github.com/user-attachments/files/27167670/cultural.csv)
 # Kotodama-Ai
 Global Cultural Language Intelligence        ║  Gen-Z Slang · Idioms · Asian Languages · Cross-Cultural Decoder    
 Category,Text,Language,Annotations,Learning Type,
